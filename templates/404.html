@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% block title %}404 - Page Not Found.{% endblock %}
 {% block content %}
-    <div class="container d-flex align-self-center">]
+    <div class="d-flex card container-fluid rounded-1 shadow m-1 p-3 flex-column align-items-center" data-aos="">
         <h1>404 - Page Not Found</h1>
         <p>The page you are looking for does not exist.</p>
         <a href="{{ url_for('home') }}">Go Home</a>
