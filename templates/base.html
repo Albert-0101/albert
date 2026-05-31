@@ -16,10 +16,13 @@
             <div class="collapse navbar-collapse" id="navbar">
                 <ul class="navbar-nav ml-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="">Toggle navigation</a>
+                        <a class="nav-link" href="{{ url_for('/') }}" class="{% block homeActive %}{% endblock %}">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href=""></a>
+                        <a class="nav-link" href="{{ url_for('/experiences') }}" class="{% block expActive %}{% endblock %}">Experiences</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('/certificates') }}" class="{% block certifActive %}{% endblock %}">Certificates</a>
                     </li>
                 </ul>
             </div>
