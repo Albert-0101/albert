@@ -5,7 +5,6 @@ app = Flask(__name__)
 def page_not_found(error):
     return render_template('404.html'), 404
 
-
 @app.route('/')
 def home():
     return render_template("index.html")
@@ -13,6 +12,11 @@ def home():
 @app.route('/experience')
 def experience():
     return render_template("experience.html")
+
+@app.route('/certificates')
+def certificates():
+    return render_template("certificates.html")
+
 
 if __name__ == '__main__':
     app.run(debug=True)
