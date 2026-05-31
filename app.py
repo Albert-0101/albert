@@ -1,4 +1,7 @@
 from flask import render_template, Flask
+import smtplib
+from email.message import EmailMessage
+
 app = Flask(__name__)
 
 @app.errorhandler(404)
@@ -16,6 +19,7 @@ def experience():
 @app.route('/certificates')
 def certificates():
     return render_template("certificates.html")
+
 
 
 if __name__ == '__main__':
