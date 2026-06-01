@@ -2,13 +2,18 @@
 {% block title %}Home{% endblock %}
 {% block homeActive %}active{% endblock %}
 {% block content %}
-    <div class="card container-fluid rounded-1 shadow m-1 p-3">
-        <h1>Albert's Portfolio</h1>
-        <div class="d-flex">
-            <div class="col card rounded shadow ">test</div>
-            <div class="col card rounded"></div>
+    <div class="container">
+        <div class="row align-items-center px-0 py-5">
+            <div class="col-xl-8 hero-1 text-xl-start">
+                <p class="font-monospace text-muted">4 years • 8 products • 2 teams scaled</p>
+                <h1 class="font-monospace txt-greet">Hello, I'm <br><span class="fw-bold">Albert Li</span>.</h1>
+                <hr class="w-100 txt-div">
+                <p class="font-monospace text-muted fs-3">Freelance Developer</p>
+            </div>
+            <div class="col-xl-4 hero-2 text-center">
+                <img src="static/image.png" alt="Albert's picture" style="max-width: 500px;" class="justify-content-center " id="albertImg">
+            </div>
+
         </div>
-        
     </div>
-    
 {% endblock %}
