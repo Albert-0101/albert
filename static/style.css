@@ -1,17 +1,24 @@
-@media (min-width: 767px) {
-    .txt-greet{
-        font-size: 70px;
-    }
+.body{
+    scroll-behavior: smooth;
+    box-shadow: 10px;
 }
 
-@media (max-width: 500px) {
-    .hero-2{
-        display:flex;
-        align-content: center;
-    }
+.btn-approach{
+    height: 46.6666px;
+    width: 140px;
+    font-size: large;
 }
 
-@media (max-width: 991px) {
+
+
+
+/* Small screens */
+
+@media (max-width: 990px) {
+    .hero-1{
+        text-align: center;
+        font-size: medium;
+    }
     .hero-2{
         display: flex;
         justify-content: center;
@@ -19,12 +26,43 @@
     .txt-greet{
         font-size: 50px;
     }
-
-    .hero-1{
-        text-align: center;
-        font-size: medium;
-    }
     .txt-div{
         display: none;
+    }
+    .hero-3{
+        flex: 0 0 auto;
+        width: 100%;
+        text-align: center;
+    }
+    .albertImg{
+        max-width: 50%;
+        margin: 10px;
+    }
+    .txt-desc{
+        font-family: monospace;
+        font-size: 16px;
+    }
+}
+
+/* Large screens */
+
+@media (min-width: 990px) {
+    .txt-greet{
+        font-size: 70px;
+    }
+    .hero-1{
+        flex: 0 0 auto;
+        width: 66.666666%;
+    }
+    .hero-2{
+        flex: 0 0 auto;
+        width: 33.333333%;
+    }
+    .albertImg{
+        max-width: 72%;
+    }
+    .txt-desc{
+        font-family: monospace;
+        font-size: 14.5px;
     }
 }
